@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+请访问 Pages 所列出的页面。
